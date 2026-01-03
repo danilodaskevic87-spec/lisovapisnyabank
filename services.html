@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Послуги</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+body{font-family:Arial;background:#020617;color:#fff;padding:20px}
+.box{max-width:420px;margin:auto;background:#020617;padding:20px;border-radius:16px}
+button,input{width:100%;padding:12px;margin-top:8px;border-radius:10px;border:none}
+button{background:#22c55e;font-weight:bold}
+input{background:#0f172a;color:#fff}
+.badge{padding:4px 8px;border-radius:8px;font-size:12px}
+.admin{background:#ef4444}
+.vip{background:#facc15;color:#000}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>🛎 Послуги</h2>
+<p>Баланс: <b><span id="balance">0</span></b></p>
+<p id="role"></p>
+
+<button onclick="buy(5)">🍬 Цукерка – 5</button>
+<button onclick="buy(3)">💧 Вода – 3</button>
+
+<h3>🌲 Ліснички</h3>
+<input id="qty" type="number" min="1" value="1">
+<button onclick="buyLis()">Купити ліснички (0.3 грн)</button>
+
+<button onclick="logout()">🚪 Вийти</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
